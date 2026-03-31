@@ -1,0 +1,3 @@
+window.__env = {
+  VITE_API_URL: "http://localhost:9090/api/v1"
+};
